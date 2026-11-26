@@ -1,5 +1,6 @@
 import { ContactSection } from "@/components/sections/contact-section";
 import { FaqSection } from "@/components/sections/faq-section";
+import { GoogleBusinessSection } from "@/components/sections/google-business-section";
 import { HeroSection } from "@/components/sections/hero-section";
 import { ServicesSection } from "@/components/sections/services-section";
 import { StatsSection } from "@/components/sections/stats-section";
@@ -14,6 +15,7 @@ export function HomePage() {
       <ServicesSection />
       <ValuePropositionSection />
       <TestimonialsSection />
+      <GoogleBusinessSection />
       <FaqSection />
       <ContactSection />
     </main>
