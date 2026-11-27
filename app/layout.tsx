@@ -146,11 +146,6 @@ export const metadata: Metadata = {
   alternates: {
     canonical: siteUrl
   },
-  icons: {
-    icon: "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/eluwa-prime-logo-new.png",
-    shortcut: "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/eluwa-prime-logo-new.png",
-    apple: "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/eluwa-prime-logo-new.png"
-  },
   other: {
     "linkedin:profile": "https://www.linkedin.com/in/monday-eluwa-ab2831256/"
   }

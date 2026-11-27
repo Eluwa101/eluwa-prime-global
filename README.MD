@@ -21,6 +21,9 @@ app/
     page.tsx
   fonts.ts
   globals.css
+  apple-icon.png
+  favicon.ico
+  icon.svg
   layout.tsx
   page.tsx
   robots.ts
