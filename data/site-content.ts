@@ -24,7 +24,9 @@ export const companyProfile: CompanyProfile = {
   about:
     "Founded in 2019, Eluwa Prime Global (Prime Global Consulting) is a pioneering private company providing quality solutions to private and public establishments. We translate client needs into technical specifications and engineering excellence.",
   hours: "Monday - Friday, 8 AM - 4 PM",
-  email: "eluwamonday2017@gmail.com"
+  email: "eluwamonday2017@gmail.com",
+  address: "Capital Plaza, 3, Osogbo 230103, Osun, Nigeria",
+  plusCode: "QGJF+R6 Osogbo, Nigeria"
 };
 
 export const socialLinks: SocialLinks = {

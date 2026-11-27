@@ -1,10 +1,12 @@
 import styles from "./google-business.module.css";
 import { Reveal } from "@/components/ui/reveal";
+import { companyProfile } from "@/data/site-content";
 import { SectionHeading } from "@/components/ui/section-heading";
 
 const reviewUrl = "https://g.page/r/CTFsHK_hEWzDEBM/review";
-const mapUrl = "https://www.google.com/maps?q=Eluwa%20Prime%20Global&output=embed";
-const directionsUrl = "https://www.google.com/maps/search/?api=1&query=Eluwa%20Prime%20Global";
+const mapQuery = encodeURIComponent(`${companyProfile.plusCode} ${companyProfile.address}`);
+const mapUrl = `https://www.google.com/maps?q=${mapQuery}&output=embed`;
+const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
 
 export function GoogleBusinessSection() {
   return (
@@ -37,6 +39,7 @@ export function GoogleBusinessSection() {
               <div>
                 <span className={styles.eyebrow}>Visit our business</span>
                 <h3>Find us on Google Maps</h3>
+                <p className={styles.address}>{companyProfile.address}</p>
               </div>
               <a href={directionsUrl} target="_blank" rel="noreferrer noopener" aria-label="Get directions to Eluwa Prime Global on Google Maps">
                 Get directions <span aria-hidden="true">↗</span>
@@ -45,7 +48,7 @@ export function GoogleBusinessSection() {
             <iframe
               className={styles.map}
               src={mapUrl}
-              title="Google Maps search for Eluwa Prime Global"
+              title="Google Map showing Eluwa Prime Global at Capital Plaza, Osogbo"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen

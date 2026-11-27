@@ -97,7 +97,8 @@ export const metadata: Metadata = {
     "conversion optimisation",
     // Location
     "software company Nigeria",
-    "Lagos tech company",
+    "Osogbo tech company",
+    "Osun State software company",
     "Nigerian software developer",
     "African technology consulting",
     "IT services Nigeria"
@@ -170,6 +171,14 @@ const jsonLd = {
       description:
         "Eluwa Prime Global is an AI-powered software development and IT consulting company founded by Eluwa Monday in 2019. We specialise in artificial intelligence integration, custom software development, customer support automation, digital strategy, and business process outsourcing.",
       email: "eluwamonday2017@gmail.com",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Capital Plaza, 3",
+        addressLocality: "Osogbo",
+        addressRegion: "Osun",
+        postalCode: "230103",
+        addressCountry: "NG"
+      },
       founder: {
         "@type": "Person",
         name: "Eluwa Monday",

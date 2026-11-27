@@ -119,3 +119,10 @@
     flex-direction: column;
   }
 }
+
+.address {
+  margin: 0.35rem 0 0;
+  color: #4f6772;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}

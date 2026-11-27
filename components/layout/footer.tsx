@@ -85,6 +85,8 @@ export function Footer() {
         </div>
 
         <div>
+          <h3>Visit Us</h3>
+          <p>{companyProfile.address}</p>
           <h3>Hours of Operation</h3>
           <p>{companyProfile.hours}</p>
           <h3>Mission</h3>

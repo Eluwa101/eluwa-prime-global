@@ -49,6 +49,8 @@ export type CompanyProfile = {
   about: string;
   hours: string;
   email: string;
+  address: string;
+  plusCode: string;
 };
 
 export type TeamProfile = {
