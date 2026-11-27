@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { bodyFont, headingFont } from "@/app/fonts";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
-import { BallGame } from "@/components/ui/ball-game";
 import { ScrollProgress } from "@/components/ui/scroll-progress";
 import { ScrollToTop } from "@/components/ui/scroll-to-top";
 import { siteUrl } from "@/data/site-content";
@@ -276,7 +275,6 @@ export default function RootLayout({ children }: RootLayoutProps) {
         <Header />
         {children}
         <Footer />
-        <BallGame />
         <ScrollToTop />
       </body>
     </html>

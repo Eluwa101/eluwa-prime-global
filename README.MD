@@ -73,7 +73,7 @@ types/
 - Scroll reveal animations for cards and content blocks
 - Parallax treatment for featured imagery
 - Animated counters in the impact section
-- Scroll progress bar, scroll-to-top button and a ball-game easter egg
+- Scroll progress bar, scroll-to-top button and a ball-game easter egg (currently disabled; remount `<BallGame />` in `app/layout.tsx` to re-enable)
 - SEO: metadata, JSON-LD, `robots.ts` and `sitemap.ts` (site URL is `siteUrl` in `data/site-content.ts`)
 - Static export (`output: "export"`) deployed to GitHub Pages via GitHub Actions
 - Data-driven content structure for easy future edits

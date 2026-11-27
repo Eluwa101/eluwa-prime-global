@@ -14,6 +14,10 @@ import type {
   WorkHighlight,
   WorkPhase
 } from "@/types/site";
+import cloudSolutions from "@/assets/images/cloud-solutions.jpg";
+import eluwaPrimeOffice from "@/assets/images/eluwa-prime-office.jpg";
+import openOffice from "@/assets/images/open-office.jpg";
+import teamMeeting from "@/assets/images/team-meeting.jpg";
 
 export const siteUrl = "https://eluwa101.github.io/eluwa-prime-global";
 
@@ -169,13 +173,13 @@ export const imagery = {
   logo:
     "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/eluwa-prime-logo-new.png",
   hero:
-    "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80&fm=webp",
+    eluwaPrimeOffice.src,
   value:
-    "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/eluwa-prime-global-building.jpeg",
+    openOffice.src,
   contact:
-    "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80&fm=webp",
+    teamMeeting.src,
   building:
-    "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/eluwa-prime-global-building.jpeg",
+    cloudSolutions.src,
   portrait:
     "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/my_official_pics.jpg"
 };
