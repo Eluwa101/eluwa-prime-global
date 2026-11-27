@@ -39,7 +39,6 @@ export const socialLinks: SocialLinks = {
 
 export const navigationItems: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "Services", href: "/#services" },
   { label: "Work", href: "/work" },
   { label: "Portfolio", href: "/portfolio" },
   { label: "Team", href: "/team" },
