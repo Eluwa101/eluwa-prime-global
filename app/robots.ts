@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { siteUrl } from "@/data/site-content";
 
 export const dynamic = "force-static";
 
@@ -10,6 +11,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/"
       }
     ],
-    sitemap: "https://eluwa101.github.io/eluwa-prime-global/sitemap.xml"
+    sitemap: `${siteUrl}/sitemap.xml`
   };
 }

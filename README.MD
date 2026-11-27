@@ -23,6 +23,8 @@ app/
   globals.css
   layout.tsx
   page.tsx
+  robots.ts
+  sitemap.ts
 components/
   layout/
     footer.tsx
@@ -46,9 +48,12 @@ components/
     value-proposition-section.tsx
   ui/
     animated-counter.tsx
+    ball-game.tsx
     brand-mark.tsx
     parallax-panel.tsx
     reveal.tsx
+    scroll-progress.tsx
+    scroll-to-top.tsx
     section-heading.tsx
     service-icon.tsx
 data/
@@ -68,6 +73,9 @@ types/
 - Scroll reveal animations for cards and content blocks
 - Parallax treatment for featured imagery
 - Animated counters in the impact section
+- Scroll progress bar, scroll-to-top button and a ball-game easter egg
+- SEO: metadata, JSON-LD, `robots.ts` and `sitemap.ts` (site URL is `siteUrl` in `data/site-content.ts`)
+- Static export (`output: "export"`) deployed to GitHub Pages via GitHub Actions
 - Data-driven content structure for easy future edits
 
 ## Getting Started
@@ -79,5 +87,5 @@ npm run dev
 
 ## Notes
 
-- The layout uses remote WebP-ready Unsplash image sources as placeholders for production photography.
+- The layout uses remote Unsplash image sources as placeholders for production photography.
 - The contact form currently demonstrates a front-end submission state and is ready for API or email integration.

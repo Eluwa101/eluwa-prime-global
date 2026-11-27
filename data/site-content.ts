@@ -15,6 +15,8 @@ import type {
   WorkPhase
 } from "@/types/site";
 
+export const siteUrl = "https://eluwa101.github.io/eluwa-prime-global";
+
 export const companyProfile: CompanyProfile = {
   name: "Eluwa Prime Global",
   mission:
@@ -26,7 +28,6 @@ export const companyProfile: CompanyProfile = {
 };
 
 export const socialLinks: SocialLinks = {
-  facebook: "https://www.facebook.com/me/",
   linkedin: "https://www.linkedin.com/in/monday-eluwa-ab2831256/",
   twitter: "https://x.com/Eluwa101",
   whatsapp: "https://wa.me/qr/HDO6IF35JHN7J1"

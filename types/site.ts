@@ -95,7 +95,6 @@ export type TeamMember = {
 };
 
 export type SocialLinks = {
-  facebook: string;
   linkedin: string;
   twitter: string;
   whatsapp: string;
