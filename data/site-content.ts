@@ -14,9 +14,7 @@ import type {
   WorkHighlight,
   WorkPhase
 } from "@/types/site";
-import cloudSolutions from "@/assets/images/cloud-solutions.jpg";
 import eluwaPrimeOffice from "@/assets/images/eluwa-prime-office.jpg";
-import openOffice from "@/assets/images/open-office.jpg";
 import teamMeeting from "@/assets/images/team-meeting.jpg";
 
 export const siteUrl = "https://eluwa101.github.io/eluwa-prime-global";
@@ -175,11 +173,11 @@ export const imagery = {
   hero:
     eluwaPrimeOffice.src,
   value:
-    openOffice.src,
+    "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/eluwa-prime-global-building.jpeg",
   contact:
     teamMeeting.src,
   building:
-    cloudSolutions.src,
+    "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/eluwa-prime-global-building.jpeg",
   portrait:
     "https://pdoqlgpnznvxatyklvfs.supabase.co/storage/v1/object/public/byu-pathway-career-chats/images/my_official_pics.jpg"
 };
